@@ -1,0 +1,8 @@
+.user-card {
+    display: flex;
+    gap: 1rem;
+    border: 2px solid;
+    border-radius: .5rem;
+    flex-grow: 1;
+    padding: 1.25rem 1rem;
+}
